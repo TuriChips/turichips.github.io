@@ -76,5 +76,17 @@
     "repo": "TuriChips/chip-2600",
     "branch": "main",
     "show": true
+  },
+  {
+    "slug": "systolic",
+    "name": "Systolic arrays (Kung and Leiserson)",
+    "year": 1978,
+    "kind": "Systolic array",
+    "status": "Released",
+    "image": "img/systolic-layout.png",
+    "description": "The two arrays of Kung and Leiserson's 1978 report: a line of identical multiply-accumulate cells passing data neighbour to neighbour in lock-step, so a matrix product streams out. There was never a 1978 chip: this is the paper's architecture, built in Verilog from its figures. Our own sky130 layout is on the card; it fails hold timing, so no speed is claimed.",
+    "repo": "TuriChips/chip-systolic",
+    "branch": "main",
+    "show": true
   }
 ]
