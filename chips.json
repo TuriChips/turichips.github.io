@@ -64,5 +64,17 @@
     "repo": "TuriChips/chip-z80",
     "branch": "main",
     "show": true
+  },
+  {
+    "slug": "2600",
+    "name": "Atari 2600 (TIA and RIOT)",
+    "year": 1977,
+    "kind": "Retro console chips",
+    "status": "Released",
+    "image": "img/2600-layout.png",
+    "description": "The two custom chips of the Atari Video Computer System: the TIA, which draws the picture one colour clock at a time, and the RIOT (6532) with its RAM, ports and timer. The CPU is our 6502 reused. Rebuilt from Atari's own documents and checked against the MVT test ROMs (81 of 81 pass). Our own sky130 layout is on the card; hold timing is met at the typical corner only, so no speed is claimed.",
+    "repo": "TuriChips/chip-2600",
+    "branch": "main",
+    "show": true
   }
 ]
